@@ -1,4 +1,6 @@
-github.com/ohler55/ojg v1.27.0 h1:1JzdkMpDc/X9bzRaN1+8AFLnrSiFy96yDSaeACCGD5U=
-github.com/ohler55/ojg v1.27.0/go.mod h1:/Y5dGWkekv9ocnUixuETqiL58f+5pAsUfg5P8e7Pa2o=
-golang.org/x/text v0.28.0 h1:rhazDwis8INMIwQ4tpjLDzUhx6RlXqZNPEM0huQojng=
-golang.org/x/text v0.28.0/go.mod h1:U8nCwOR8jO/marOQ0QbDiOngZVEBB7MAiitBuMjXiNU=
+github.com/ohler55/ojg v1.28.10 h1:iiz3DfdNAXNl6t6JM/6Pf3XMPkEABO5HvHpTV+ApMaw=
+github.com/ohler55/ojg v1.28.10/go.mod h1:/Y5dGWkekv9ocnUixuETqiL58f+5pAsUfg5P8e7Pa2o=
+github.com/ohler55/slip v1.6.1 h1:d5RGKCGqctBIzG1Fzqx1UGBMRk6VSYmtVE2RKYhnfRA=
+github.com/ohler55/slip v1.6.1/go.mod h1:DqVU/s34ocIv/JLXqr+B4s67jT4wCHLERNtXeMQZ3XY=
+golang.org/x/text v0.44.0 h1:YItdp/mQNGnsmrgpcdA5yQ3bnRxCfo/Tj/iByGW9GGo=
+golang.org/x/text v0.44.0/go.mod h1:S4FR1waQ9LbjQTls97SyRjDaUUVkaM+cXwwuG/G+MwY=
